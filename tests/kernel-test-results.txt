@@ -1,0 +1,13 @@
+PASS mixed workload: integrated CPU, page fault, I/O, protection and exit
+PASS memory translation, page table reverse map and actual eviction
+PASS FIFO vs LRU selects distinct frames on controlled accesses
+PASS file descriptors, read completion, owner-only write and denial
+PASS unprotected shared counter loses update with RR quantum 1
+PASS mutex protects counter and transfers ownership
+PASS opposing acquisition creates cycle and abort releases resources
+PASS disk FCFS versus SSTF selection
+PASS deterministic replay
+PASS fork, inherited descriptor, wait and child exit notification
+  config sweep: 252 ; capped runs: 0
+PASS accounting and invariants across 252 configurations
+11 test groups passed

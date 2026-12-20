@@ -1,0 +1,1 @@
+PASS UI adapter: initialization, navigation, config, step, run, process selection, comparison, scenario changes, deadlock recovery
